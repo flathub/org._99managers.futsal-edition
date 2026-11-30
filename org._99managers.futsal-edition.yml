@@ -27,7 +27,7 @@ modules:
       # x86_64
       - type: archive
         strip-components: 0
-        url: https://codeberg.org/dulvui/99managers-futsal-edition/releases/download/v0.10.0/99managers-futsal-edition-linux-x86-64.zip
+        url: https://codeberg.org/dulvui/99managers-futsal-edition/releases/download/v0.10.0/99managers-futsal-edition-linux.zip
         sha256: edf6d00266f07f5557c34146174ad4216afd9f4b2872a556b809c09b61babc25
       - type: file
         url: https://codeberg.org/dulvui/99managers-futsal-edition/raw/commit/0c8926f4a9a0b075eb2efa76620947a41748e4f2/flatpak/org._99managers.futsal-edition.appdata.xml
