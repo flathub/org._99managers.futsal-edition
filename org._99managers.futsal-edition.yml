@@ -27,11 +27,11 @@ modules:
       # x86_64
       - type: archive
         strip-components: 0
-        url: https://codeberg.org/dulvui/99managers-futsal-edition/releases/download/v0.10.1/99managers-futsal-edition-linux.zip
-        sha256: 40874c8e2e06e5ffab5db6efec7adc96e67d8fb083f81d23b77b0065e2a03801
+        url: https://codeberg.org/dulvui/99managers-futsal-edition/releases/download/v0.10.2/99managers-futsal-edition-linux.zip
+        sha256: 8ccb6b3ec5c6e04c2ddf563be4af36f717e46c6831fde3a35336f4ad497a1603
       - type: file
-        url: https://codeberg.org/dulvui/99managers-futsal-edition/raw/commit/de0eed171aaadb8831c0b14709c8d502084545ad/flatpak/org._99managers.futsal-edition.appdata.xml
-        sha256: 36dbfccafeb05075ae88e34b4020de6be132a199407629943519bc4836cee45f
+        url: https://codeberg.org/dulvui/99managers-futsal-edition/raw/commit/c9f973ff6a2e49792006fce4d159eb5134d23087/flatpak/org._99managers.futsal-edition.appdata.xml
+        sha256: 9a97cc6530e6641630ac10621fd82ad2182942e4cd78fc61857720aa4983eec7
       - type: file
         url: https://codeberg.org/dulvui/99managers-futsal-edition/raw/commit/f35c9c9045da9faa3300f7635cc4ec34e3f168c3/flatpak/org._99managers.futsal-edition.desktop
         sha256: b7e3d43e462f9155b2c2a88d873017d309884f3a07456a7aa394766f446fb85c
